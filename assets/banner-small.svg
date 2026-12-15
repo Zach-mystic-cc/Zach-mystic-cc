@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340">
+ <style>text{font-family:Consolas,monospace}.lift{animation:float 6s ease-in-out infinite}.trace{animation:pass 7s linear infinite}@keyframes float{50%{transform:translateY(-12px)}}@keyframes pass{to{stroke-dashoffset:-100}}@media(prefers-reduced-motion:reduce){.lift,.trace{animation:none}}</style>
+ <rect width="800" height="340" rx="14" fill="#f6f2e9"/>
+
+<text x="36" y="63" fill="#aa3118" font-size="26" textLength="470" lengthAdjust="spacingAndGlyphs">ENGINEERING THE PHYSICAL WORLD</text>
+<g transform="translate(-43 0) scale(1.08 1)"><!-- Custom JVC wordmark -->
+<g fill="#1d1e1d">
+  <path d="M122 104H205V204L182 227H97L74 204V172H98
+    V193L107 203H172L181 194V128H122Z"/>
+  <path d="M225 104H252L295 201L338 104H365
+    L311 227H279Z"/>
+  <path d="M401 104H482L505 127V155H481V137L472 128
+    H411L402 137V194L411 203H472L481 194V176H505
+    V204L482 227H401L378 204V127Z"/>
+</g>
+
+</g>
+<text x="36" y="281" fill="#444039" font-size="23" textLength="470" lengthAdjust="spacingAndGlyphs">SOFTWARE / HARDWARE / EMBEDDED SYSTEMS</text>
+
+ <g transform="translate(654 170) scale(0.62)"><defs><pattern id="paper" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#d6cfc1" fill="none"/></pattern></defs>
+  <rect x="-208" y="-144" width="416" height="288" fill="url(#paper)"/>
+  <circle cx="44" cy="-8" r="117" fill="#d94120"/><path d="M-215 -144h14m-7 -7v14" stroke="#1d1e1d" stroke-width="2"/><path d="M-215 144h14m-7 -7v14" stroke="#1d1e1d" stroke-width="2"/><path d="M201 -144h14m-7 -7v14" stroke="#1d1e1d" stroke-width="2"/><path d="M201 144h14m-7 -7v14" stroke="#1d1e1d" stroke-width="2"/><path d="M-142 -126V126" stroke="#1d1e1d" stroke-dasharray="4 5"/><path d="M142 -126V126" stroke="#1d1e1d" stroke-dasharray="4 5"/><path d="M0 -126V126" stroke="#1d1e1d" stroke-dasharray="4 5"/><g transform="translate(0 63)"><g class="still">
+   <path d="M-142 0v10L0 81l142 -71V0Z" fill="#1d1e1d" stroke="#1d1e1d" stroke-width="2"/>
+   <path d="M-142 0L0 -71 142 0 0 71Z" fill="#f6f2e9" stroke="#1d1e1d" stroke-width="2"/>
+   <g transform="matrix(1 .5 -1 .5 0 0)" fill="none" stroke="#1d1e1d" stroke-width="2"><path d="M-45 -62v18M-45 62v-18M-62 -45h18M62 -45h-18"/><path d="M-35 -62v18M-35 62v-18M-62 -35h18M62 -35h-18"/><path d="M-25 -62v18M-25 62v-18M-62 -25h18M62 -25h-18"/><path d="M-15 -62v18M-15 62v-18M-62 -15h18M62 -15h-18"/><path d="M-5 -62v18M-5 62v-18M-62 -5h18M62 -5h-18"/><path d="M5 -62v18M5 62v-18M-62 5h18M62 5h-18"/><path d="M15 -62v18M15 62v-18M-62 15h18M62 15h-18"/><path d="M25 -62v18M25 62v-18M-62 25h18M62 25h-18"/><path d="M35 -62v18M35 62v-18M-62 35h18M62 35h-18"/><path d="M45 -62v18M45 62v-18M-62 45h18M62 45h-18"/><rect x="-41" y="-41" width="82" height="82" rx="5" fill="#1d1e1d"/><rect x="-29" y="-29" width="58" height="58" stroke="#f6f2e9"/><path d="M-18 0h9l5 -14 8 28 5 -14h9" stroke="#d94120" stroke-width="5"/></g></g></g><g transform="translate(0 0)"><g class="still">
+   <path d="M-142 0v10L0 81l142 -71V0Z" fill="#1d1e1d" stroke="#1d1e1d" stroke-width="2"/>
+   <path d="M-142 0L0 -71 142 0 0 71Z" fill="#1d1e1d" stroke="#1d1e1d" stroke-width="2"/>
+   <g transform="matrix(1 .5 -1 .5 0 0)" fill="none" stroke="#f6f2e9" stroke-width="2"><path d="M-45 -62v18M-45 62v-18M-62 -45h18M62 -45h-18"/><path d="M-35 -62v18M-35 62v-18M-62 -35h18M62 -35h-18"/><path d="M-25 -62v18M-25 62v-18M-62 -25h18M62 -25h-18"/><path d="M-15 -62v18M-15 62v-18M-62 -15h18M62 -15h-18"/><path d="M-5 -62v18M-5 62v-18M-62 -5h18M62 -5h-18"/><path d="M5 -62v18M5 62v-18M-62 5h18M62 5h-18"/><path d="M15 -62v18M15 62v-18M-62 15h18M62 15h-18"/><path d="M25 -62v18M25 62v-18M-62 25h18M62 25h-18"/><path d="M35 -62v18M35 62v-18M-62 35h18M62 35h-18"/><path d="M45 -62v18M45 62v-18M-62 45h18M62 45h-18"/><rect x="-41" y="-41" width="82" height="82" rx="5" fill="#f6f2e9"/><rect x="-29" y="-29" width="58" height="58" stroke="#1d1e1d"/><path d="M-18 0h9l5 -14 8 28 5 -14h9" stroke="#d94120" stroke-width="5"/></g></g></g><g transform="translate(0 -63)"><g class="lift">
+   <path d="M-142 0v10L0 81l142 -71V0Z" fill="#1d1e1d" stroke="#1d1e1d" stroke-width="2"/>
+   <path d="M-142 0L0 -71 142 0 0 71Z" fill="#f6f2e9" stroke="#1d1e1d" stroke-width="2"/>
+   <g transform="matrix(1 .5 -1 .5 0 0)" fill="none" stroke="#1d1e1d" stroke-width="2"><path d="M-45 -62v18M-45 62v-18M-62 -45h18M62 -45h-18"/><path d="M-35 -62v18M-35 62v-18M-62 -35h18M62 -35h-18"/><path d="M-25 -62v18M-25 62v-18M-62 -25h18M62 -25h-18"/><path d="M-15 -62v18M-15 62v-18M-62 -15h18M62 -15h-18"/><path d="M-5 -62v18M-5 62v-18M-62 -5h18M62 -5h-18"/><path d="M5 -62v18M5 62v-18M-62 5h18M62 5h-18"/><path d="M15 -62v18M15 62v-18M-62 15h18M62 15h-18"/><path d="M25 -62v18M25 62v-18M-62 25h18M62 25h-18"/><path d="M35 -62v18M35 62v-18M-62 35h18M62 35h-18"/><path d="M45 -62v18M45 62v-18M-62 45h18M62 45h-18"/><rect x="-41" y="-41" width="82" height="82" rx="5" fill="#1d1e1d"/><rect x="-29" y="-29" width="58" height="58" stroke="#f6f2e9"/><path d="M-18 0h9l5 -14 8 28 5 -14h9" stroke="#d94120" stroke-width="5"/></g></g></g></g></svg>

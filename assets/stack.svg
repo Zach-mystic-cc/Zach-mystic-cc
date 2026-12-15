@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-labelledby="title">
+<title id="title">Languages and web tools connected by a circuit trace</title>
+<defs>
+ <path id="bus" d="M0 110H1000M125 88V132M375 88V132M625 88V132M875 88V132"/>
+ <g id="pad">
+  <path d="M-102 -31H90L102 -19V31H-102Z" fill="#fffcf5" stroke="#d6cfc1" stroke-width="2"/>
+  <path d="M-102 -13V13" stroke="#d94120" stroke-width="4"/>
+ </g>
+ <style>
+ text{font:600 24px 'Segoe UI',Arial,sans-serif;fill:#1d1e1d;text-anchor:middle}
+ .packet{animation:transmit 6s linear infinite}
+ @keyframes transmit{to{stroke-dashoffset:-1000}}
+ @media(prefers-reduced-motion:reduce){.packet{animation:none}}
+ </style>
+</defs>
+<rect width="1000" height="220" rx="14" fill="#f6f2e9"/>
+<use href="#bus" stroke="#b7ae9f" stroke-width="2"/>
+<path class="packet" d="M0 110H1000" stroke="#d94120" stroke-width="3" stroke-dasharray="38 462"/>
+<g transform="translate(125 57)"><use href="#pad"/><text y="8">Rust</text></g>
+<g transform="translate(375 57)"><use href="#pad"/><text y="8">TypeScript</text></g>
+<g transform="translate(625 57)"><use href="#pad"/><text y="8">JavaScript</text></g>
+<g transform="translate(875 57)"><use href="#pad"/><text y="8">Python</text></g>
+<g transform="translate(125 163)"><use href="#pad"/><text y="8">React</text></g>
+<g transform="translate(375 163)"><use href="#pad"/><text y="8">Next.js</text></g>
+<g transform="translate(625 163)"><use href="#pad"/><text y="8">Tailwind CSS</text></g>
+<g transform="translate(875 163)"><use href="#pad"/><text y="8">Supabase</text></g>
+<g fill="#d94120"><circle cx="125" cy="110" r="4"/><circle cx="375" cy="110" r="4"/><circle cx="625" cy="110" r="4"/><circle cx="875" cy="110" r="4"/></g>
+</svg>

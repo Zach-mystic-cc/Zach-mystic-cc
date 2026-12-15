@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="374" viewBox="0 0 520 374">
+<defs><g id="pad"><path d="M-106 -31H94L106 -19V31H-106Z" fill="#fffcf5" stroke="#d6cfc1" stroke-width="2"/><path d="M-106 -13V13" stroke="#d94120" stroke-width="4"/></g></defs>
+<style>text{font:600 25px 'Segoe UI',Arial,sans-serif;fill:#1d1e1d;text-anchor:middle}.packet{animation:run 5s linear infinite}@keyframes run{to{stroke-dashoffset:-374}}@media(prefers-reduced-motion:reduce){.packet{animation:none}}</style>
+<rect width="520" height="374" rx="14" fill="#f6f2e9"/>
+<path d="M260 0V374M236 58H284M236 144H284M236 230H284M236 316H284" stroke="#b7ae9f" stroke-width="2"/>
+<path d="M260 0V374" stroke="#d94120" stroke-width="3" stroke-dasharray="24 163" class="packet"/>
+<g transform="translate(130 58)"><use href="#pad"/><text y="8">Rust</text></g>
+<g transform="translate(390 58)"><use href="#pad"/><text y="8">TypeScript</text></g>
+<g transform="translate(130 144)"><use href="#pad"/><text y="8">JavaScript</text></g>
+<g transform="translate(390 144)"><use href="#pad"/><text y="8">Python</text></g>
+<g transform="translate(130 230)"><use href="#pad"/><text y="8">React</text></g>
+<g transform="translate(390 230)"><use href="#pad"/><text y="8">Next.js</text></g>
+<g transform="translate(130 316)"><use href="#pad"/><text y="8">Tailwind CSS</text></g>
+<g transform="translate(390 316)"><use href="#pad"/><text y="8">Supabase</text></g>
+</svg>

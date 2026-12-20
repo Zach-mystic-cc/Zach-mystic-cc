@@ -3,7 +3,7 @@
   <img src="assets/banner.svg" width="100%" alt="JVC — Engineering the Physical World. Software, hardware and embedded systems.">
 </picture>
 
-<p><strong>I'm JVC.</strong> I build tools for embedded systems, solar energy and public transit in the Philippines.</p>
+<p><strong>I'm JVC.</strong> I build tools for embedded systems, solar energy, transportation, and education.</p>
 
 <h2>Selected products</h2>
 
